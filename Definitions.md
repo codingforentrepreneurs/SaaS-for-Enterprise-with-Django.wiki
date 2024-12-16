@@ -1,6 +1,3 @@
-# Definitions
-SaaS for Enterprise
-
 _Superuser_: the Django admin user
 
 _Standard User_: normal Django user with standard SaaS privileges (not a superuser or manager). Can be promoted to manager or superuser. Can only access the standard console within the SaaS.
